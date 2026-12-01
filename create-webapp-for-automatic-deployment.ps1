@@ -21,7 +21,7 @@ if (-not $Location) {
 # Ressourcennamen festlegen
 $SubscriptionId = az account show --query id --output tsv
 $UserId = $SubscriptionId.Substring(0, 8)
-$ResourceGroup = 'rg-streamwriter'
+$ResourceGroup = 'rg-streamwriter1'
 $EnvironmentName = 'cae-streamwriter'
 $ContainerAppName = 'ca-streamwriter'
 $RegistryName = "crstreamwriter$UserId"

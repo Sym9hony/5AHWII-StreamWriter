@@ -16,9 +16,7 @@ namespace StreamWriter.Web
         private readonly double _specialCharacterRatio;
 
         // The ratio describes how many special characters to add per original text character.
-        public DailyChallengeWithRandomSpecialCharactersTextGenerator(
-            IDailyChallengeTextGenerator inner,
-            double specialCharacterRatio)
+        public DailyChallengeWithRandomSpecialCharactersTextGenerator(IDailyChallengeTextGenerator inner, double specialCharacterRatio)
         {
             ArgumentNullException.ThrowIfNull(inner);
 

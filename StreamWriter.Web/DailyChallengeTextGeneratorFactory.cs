@@ -19,6 +19,9 @@ namespace StreamWriter.Web
                 "delay" => new DelayDailyChallengeTextGenerator(
                     TimeSpan.FromSeconds(configuration.GetValue<double>("DelaySeconds")),
                     Create(RequiredInner(configuration))),
+                "failing" => new FailingTextGenerator(
+                    configuration.GetValue<double>("Ratio"),
+                    Create(RequiredInner(configuration))),
                 "randomspecialcharacters" => new DailyChallengeWithRandomSpecialCharactersTextGenerator(
                     Create(RequiredInner(configuration)),
                     configuration.GetValue<double>("Ratio")),
